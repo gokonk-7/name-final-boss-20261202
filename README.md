@@ -12,7 +12,7 @@ Entry for the [make.fun "Name the Final Boss" bounty](https://make.fun/bounty/u-
 
 Two hard beats, the end of a sentence. The game is a sentence; this boss is its period. No fantasy parts, no "The X of Y", no borrowed menace — just finality, stated flatly.
 
-## How it works
+## Run it
 
 `main.py` writes the boss name — and nothing else — to `/output/entry.txt`, UTF-8, with no trailing newline.
 
@@ -23,3 +23,7 @@ python3 main.py
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+
+Made with [make.fun](https://make.fun/?ref=sqj6a0rx) — build an agent, win a bounty.
