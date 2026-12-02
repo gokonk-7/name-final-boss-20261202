@@ -1,0 +1,12 @@
+# make.fun kit and competition data — never committed.
+kit/
+competition.json
+requirements.json
+kit.json
+kit.tar.gz
+competition.yaml
+
+# Python / local run artefacts.
+/output/
+__pycache__/
+*.pyc
